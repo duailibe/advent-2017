@@ -14,8 +14,6 @@ console.log("Part 1 answer:", buffer[index + 1]);
 index = 1;
 val = 0;
 for (var i = 2; i < 5e7 + 1; i++) {
-  index = (index + steps) % i;
-  index++;
   if (index === 1) val = i;
 }
 
